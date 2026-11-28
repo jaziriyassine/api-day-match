@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-11-28 04:50:14",
+    "last_updated": "2026-11-28 13:51:19",
     "total_matches": 44,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "يانج افريكانز",
             "away_team": "مولودية الجزائر",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "استراحة",
             "channel": "beIN SPORTS 2",
             "commentator": "غير محدد"
         },
@@ -108,7 +108,7 @@
             "home_team": "ريال بيتيس",
             "away_team": "رايو فاييكانو",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "beIN SPORTS 5",
             "commentator": "غير محدد"
         },
@@ -144,7 +144,7 @@
             "home_team": "سامسون سبور",
             "away_team": "جنتشلربيرليجي",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "استراحة",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -315,7 +315,7 @@
             "home_team": "الحزم",
             "away_team": "النصر",
             "time": "12:15",
-            "status": "لم تبدأ",
+            "status": "الشوط الثاني",
             "channel": "ثمانية 2",
             "commentator": "غير محدد"
         },
@@ -351,7 +351,7 @@
             "home_team": "الوكرة",
             "away_team": "السد القطري",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -378,7 +378,7 @@
             "home_team": "تقدم ساقية الداير",
             "away_team": "الملعب التونسي",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الثاني",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -387,7 +387,7 @@
             "home_team": "البنزرتي",
             "away_team": "الترجي الجرجيسي",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -396,7 +396,7 @@
             "home_team": "النجم الرياضي بالمتلوي",
             "away_team": "إتحاد بن قردان",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         }
