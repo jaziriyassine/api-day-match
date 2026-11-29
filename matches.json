@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-11-29 11:26:53",
+    "last_updated": "2026-11-29 19:29:12",
     "total_matches": 37,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "سيمبا",
             "away_team": "أورلاندو بايرتس",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "بى ان سبورت اكسترا 1",
             "commentator": "غير محدد"
         },
@@ -18,7 +18,7 @@
             "home_team": "بترو أتليتكو",
             "away_team": "إف سي نواذيبو",
             "time": "16:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "بى ان سبورت اكسترا 3",
             "commentator": "غير محدد"
         },
@@ -27,7 +27,7 @@
             "home_team": "الهلال السوداني",
             "away_team": "حوريا كوناكري",
             "time": "19:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "beIN SPORTS 5",
             "commentator": "غير محدد"
         },
@@ -36,7 +36,7 @@
             "home_team": "أس مانيما يونيون",
             "away_team": "سينجيدا بلاك ستارز",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "بى ان سبورت اكسترا 3",
             "commentator": "غير محدد"
         },
@@ -45,7 +45,7 @@
             "home_team": "الأهلي",
             "away_team": "بريميرو دي اوجوستو",
             "time": "16:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 3",
             "commentator": "غير محدد"
         },
@@ -54,7 +54,7 @@
             "home_team": "الصفاقســــي",
             "away_team": "بلاك بولز",
             "time": "16:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "بى ان سبورت اكسترا 1",
             "commentator": "غير محدد"
         },
@@ -63,7 +63,7 @@
             "home_team": "اتحاد العاصمة",
             "away_team": "ريال باماكو",
             "time": "19:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "beIN SPORTS 3",
             "commentator": "غير محدد"
         },
@@ -72,7 +72,7 @@
             "home_team": "إيفرتون",
             "away_team": "ليفربول",
             "time": "12:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 1",
             "commentator": "غير محدد"
         },
@@ -81,7 +81,7 @@
             "home_team": "كريستال بالاس",
             "away_team": "هال سيتي",
             "time": "14:05",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 4",
             "commentator": "غير محدد"
         },
@@ -90,7 +90,7 @@
             "home_team": "سندرلاند",
             "away_team": "توتنهام هوتسبر",
             "time": "14:05",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 1",
             "commentator": "غير محدد"
         },
@@ -99,7 +99,7 @@
             "home_team": "فولهام",
             "away_team": "بورنموث",
             "time": "14:05",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 6",
             "commentator": "غير محدد"
         },
@@ -108,7 +108,7 @@
             "home_team": "برايتون",
             "away_team": "نيوكاسل",
             "time": "14:05",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 5",
             "commentator": "غير محدد"
         },
@@ -117,7 +117,7 @@
             "home_team": "أرسنال",
             "away_team": "مانشستر سيتي",
             "time": "16:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 1",
             "commentator": "غير محدد"
         },
@@ -126,7 +126,7 @@
             "home_team": "فالنسيا",
             "away_team": "أوساسونا",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 3",
             "commentator": "غير محدد"
         },
@@ -135,7 +135,7 @@
             "home_team": "ديبورتيفو لاكورونيا",
             "away_team": "برشلونة",
             "time": "15:15",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 2",
             "commentator": "غير محدد"
         },
@@ -144,7 +144,7 @@
             "home_team": "سيلتا فيجو",
             "away_team": "فياريال",
             "time": "17:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 6",
             "commentator": "غير محدد"
         },
@@ -162,7 +162,7 @@
             "home_team": "كوروم",
             "away_team": "كوجالي سبور",
             "time": "10:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -171,7 +171,7 @@
             "home_team": "أيوب سبور",
             "away_team": "إسطنبول باشاكشهير",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -180,7 +180,7 @@
             "home_team": "فنربخشة",
             "away_team": "إيرزوروم سبور",
             "time": "16:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -189,7 +189,7 @@
             "home_team": "اوكسير",
             "away_team": "مارسيليا",
             "time": "14:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 9",
             "commentator": "غير محدد"
         },
@@ -198,7 +198,7 @@
             "home_team": "تولوز",
             "away_team": "رين",
             "time": "16:15",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 4",
             "commentator": "غير محدد"
         },
@@ -216,7 +216,7 @@
             "home_team": "أودينيزي",
             "away_team": "فيورنتينا",
             "time": "11:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "Starz Play App",
             "commentator": "غير محدد"
         },
@@ -225,7 +225,7 @@
             "home_team": "ساسولو",
             "away_team": "نابولي",
             "time": "14:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "Starz Play App",
             "commentator": "غير محدد"
         },
@@ -234,7 +234,7 @@
             "home_team": "روما",
             "away_team": "مونزا",
             "time": "17:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "Starz Play App",
             "commentator": "غير محدد"
         },
@@ -252,7 +252,7 @@
             "home_team": "فرايبورج",
             "away_team": "لايبزيج",
             "time": "14:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "‎MBC Action",
             "commentator": "غير محدد"
         },
@@ -261,7 +261,7 @@
             "home_team": "هوفنهايم",
             "away_team": "أوجسبورج",
             "time": "16:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "Shahid",
             "commentator": "غير محدد"
         },
@@ -270,7 +270,7 @@
             "home_team": "بروسيا دورتموند",
             "away_team": "باير ليفركوزن",
             "time": "18:30",
-            "status": "لم تبدأ",
+            "status": "استراحة",
             "channel": "Shahid",
             "commentator": "غير محدد"
         },
@@ -279,7 +279,7 @@
             "home_team": "جل فيسنتي",
             "away_team": "إستوريل برايا",
             "time": "18:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الثاني",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -297,7 +297,7 @@
             "home_team": "الشمال",
             "away_team": "الريان",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "الكأس 5",
             "commentator": "غير محدد"
         },
@@ -306,7 +306,7 @@
             "home_team": "نادي قطر",
             "away_team": "الشحانية",
             "time": "15:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "الكأس 6",
             "commentator": "غير محدد"
         },
@@ -324,7 +324,7 @@
             "home_team": "حمام الأنف",
             "away_team": "الأولمبي الباجي",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -333,7 +333,7 @@
             "home_team": "شبيبة العمران",
             "away_team": "الإتحاد المنستيري",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         }
