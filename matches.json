@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-11-30 23:58:33",
+    "last_updated": "2026-12-01 15:23:32",
     "total_matches": 23,
     "matches": [
         {
@@ -18,7 +18,7 @@
             "home_team": "مالي",
             "away_team": "الدومينيكان",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "الكأس 7",
             "commentator": "غير محدد"
         },
@@ -27,7 +27,7 @@
             "home_team": "استراليا",
             "away_team": "السنغال",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "الكأس 1",
             "commentator": "غير محدد"
         },
@@ -36,7 +36,7 @@
             "home_team": "كوريا الجنوبية",
             "away_team": "اليابان",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "مباشر",
             "channel": "الكأس 3",
             "commentator": "غير محدد"
         },
@@ -45,7 +45,7 @@
             "home_team": "صربيا",
             "away_team": "الصين",
             "time": "13:30",
-            "status": "لم تبدأ",
+            "status": "مباشر",
             "channel": "الكأس 8",
             "commentator": "غير محدد"
         },
@@ -54,7 +54,7 @@
             "home_team": "اليونان",
             "away_team": "الإكوادور",
             "time": "14:30",
-            "status": "لم تبدأ",
+            "status": "مباشر",
             "channel": "الكأس 9",
             "commentator": "غير محدد"
         },
@@ -63,7 +63,7 @@
             "home_team": "مصر",
             "away_team": "كولومبيا",
             "time": "15:00",
-            "status": "لم تبدأ",
+            "status": "مباشر",
             "channel": "الكأس 1",
             "commentator": "غير محدد"
         },
@@ -90,7 +90,7 @@
             "home_team": "البنك الأهلي",
             "away_team": "سموحة",
             "time": "15:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "ON Sport MAX",
             "commentator": "غير محدد"
         },
@@ -117,7 +117,7 @@
             "home_team": "بوهانغ ستيلرز",
             "away_team": "شنغهاي بورت",
             "time": "10:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 4",
             "commentator": "غير محدد"
         },
@@ -126,7 +126,7 @@
             "home_team": "فيسيل كوبه",
             "away_team": "نيوكاسل جيتس",
             "time": "10:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 2",
             "commentator": "غير محدد"
         },
@@ -135,7 +135,7 @@
             "home_team": "كاشيوا ريسول",
             "away_team": "كونغ آن هانوي",
             "time": "10:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 3",
             "commentator": "غير محدد"
         },
@@ -144,7 +144,7 @@
             "home_team": "بوريرام",
             "away_team": "كيوتو سانجا",
             "time": "12:15",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 7",
             "commentator": "غير محدد"
         },
@@ -153,7 +153,7 @@
             "home_team": "جوهور دارول تاكزيم",
             "away_team": "دايجـو",
             "time": "12:15",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 5",
             "commentator": "غير محدد"
         },
@@ -162,7 +162,7 @@
             "home_team": "جوان بكين",
             "away_team": "راتشابوري",
             "time": "12:15",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 6",
             "commentator": "غير محدد"
         },
