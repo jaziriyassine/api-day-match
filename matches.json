@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-18 17:25:34",
+    "last_updated": "2026-12-18 21:15:37",
     "total_matches": 17,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "بيراميدز",
             "away_team": "الهلال السوداني",
             "time": "16:00",
-            "status": "الشوط الثاني",
+            "status": "انتهت",
             "channel": "beIN SPORTS 1",
             "commentator": "غير محدد"
         },
@@ -18,7 +18,7 @@
             "home_team": "الترجى الرياضي",
             "away_team": "بترو أتليتكو",
             "time": "19:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 1",
             "commentator": "غير محدد"
         },
@@ -27,7 +27,7 @@
             "home_team": "شباب بلوزداد",
             "away_team": "أس مانيما يونيون",
             "time": "19:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "beIN SPORTS 5",
             "commentator": "غير محدد"
         },
@@ -36,7 +36,7 @@
             "home_team": "قاسم باشا",
             "away_team": "فنربخشة",
             "time": "17:00",
-            "status": "الشوط الأول",
+            "status": "انتهت",
             "channel": "beIN SPORTS 3",
             "commentator": "غير محدد"
         },
@@ -45,7 +45,7 @@
             "home_team": "آميد سبورتيف",
             "away_team": "جوزتيبي",
             "time": "17:00",
-            "status": "الشوط الأول",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -54,7 +54,7 @@
             "home_team": "فروزينوني",
             "away_team": "لاتسيو",
             "time": "17:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "Starz Play App",
             "commentator": "غير محدد"
         },
@@ -63,7 +63,7 @@
             "home_team": "ليتشي",
             "away_team": "إنتر ميلان",
             "time": "19:45",
-            "status": "لم تبدأ",
+            "status": "الشوط الثاني",
             "channel": "Starz Play App",
             "commentator": "غير محدد"
         },
@@ -72,7 +72,7 @@
             "home_team": "بايرن ميونيخ",
             "away_team": "فيردر بريمن",
             "time": "19:30",
-            "status": "لم تبدأ",
+            "status": "الشوط الثاني",
             "channel": "Shahid",
             "commentator": "غير محدد"
         },
@@ -81,7 +81,7 @@
             "home_team": "نيس",
             "away_team": "تولوز",
             "time": "17:00",
-            "status": "الشوط الأول",
+            "status": "انتهت",
             "channel": "beIN SPORTS 2",
             "commentator": "غير محدد"
         },
@@ -153,7 +153,7 @@
             "home_team": "الفتح الرباطي",
             "away_team": "الدفاع الجديدي",
             "time": "20:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الثاني",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         }
