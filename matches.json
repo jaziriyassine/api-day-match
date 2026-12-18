@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-18 11:56:14",
+    "last_updated": "2026-12-18 17:25:34",
     "total_matches": 17,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "بيراميدز",
             "away_team": "الهلال السوداني",
             "time": "16:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الثاني",
             "channel": "beIN SPORTS 1",
             "commentator": "غير محدد"
         },
@@ -36,7 +36,7 @@
             "home_team": "قاسم باشا",
             "away_team": "فنربخشة",
             "time": "17:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "beIN SPORTS 3",
             "commentator": "غير محدد"
         },
@@ -45,7 +45,7 @@
             "home_team": "آميد سبورتيف",
             "away_team": "جوزتيبي",
             "time": "17:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -81,7 +81,7 @@
             "home_team": "نيس",
             "away_team": "تولوز",
             "time": "17:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "beIN SPORTS 2",
             "commentator": "غير محدد"
         },
@@ -90,7 +90,7 @@
             "home_team": "المنصورة",
             "away_team": "بروكسي",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -99,7 +99,7 @@
             "home_team": "بلدية المحلة",
             "away_team": "السكة الحديد",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -108,7 +108,7 @@
             "home_team": "الترسانة",
             "away_team": "الإسماعيلي",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -117,7 +117,7 @@
             "home_team": "مسار",
             "away_team": "النصر",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -126,7 +126,7 @@
             "home_team": "المصرية للاتصالات",
             "away_team": "نادى دلتا يونايتد",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -135,7 +135,7 @@
             "home_team": "الخليج",
             "away_team": "الدرعية",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ثمانية 2",
             "commentator": "غير محدد"
         },
@@ -144,7 +144,7 @@
             "home_team": "التعاون",
             "away_team": "الفيصلي",
             "time": "14:45",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ثمانية 1",
             "commentator": "غير محدد"
         },
