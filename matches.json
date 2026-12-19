@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-19 05:54:06",
+    "last_updated": "2026-12-19 11:26:49",
     "total_matches": 36,
     "matches": [
         {
@@ -180,7 +180,7 @@
             "home_team": "كونيا سبور",
             "away_team": "أيوب سبور",
             "time": "10:30",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
