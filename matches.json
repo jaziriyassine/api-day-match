@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-21 07:40:41",
+    "last_updated": "2026-12-21 17:31:18",
     "total_matches": 7,
     "matches": [
         {
@@ -27,7 +27,7 @@
             "home_team": "طرابزون سبور",
             "away_team": "كوجالي سبور",
             "time": "17:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "beIN SPORTS 2",
             "commentator": "غير محدد"
         },
@@ -54,7 +54,7 @@
             "home_team": "الرياض",
             "away_team": "الهلال",
             "time": "14:45",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ثمانية 2",
             "commentator": "غير محدد"
         },
@@ -63,7 +63,7 @@
             "home_team": "الاتحاد",
             "away_team": "الشباب",
             "time": "17:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "ثمانية 1",
             "commentator": "غير محدد"
         }
