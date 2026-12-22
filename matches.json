@@ -1,40 +1,58 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-21 17:31:18",
-    "total_matches": 7,
+    "last_updated": "2026-12-22 00:00:02",
+    "total_matches": 8,
     "matches": [
         {
-            "league": "الدوري الإنجليزي",
-            "home_team": "تشيلسي",
-            "away_team": "أستون فيلا",
-            "time": "20:00",
+            "league": "الدوري المصري",
+            "home_team": "أبو قير للاسمدة",
+            "away_team": "وادي دجلة",
+            "time": "15:00",
             "status": "لم تبدأ",
-            "channel": "beIN SPORTS 1",
+            "channel": "ON Sport MAX",
             "commentator": "غير محدد"
         },
         {
-            "league": "الدوري الإسباني",
-            "home_team": "أتلتيك بلباو",
-            "away_team": "ريال بيتيس",
-            "time": "20:00",
+            "league": "الدوري المصري",
+            "home_team": "بترول أسيوط",
+            "away_team": "نادي الشرقية إنبي",
+            "time": "15:00",
             "status": "لم تبدأ",
-            "channel": "beIN SPORTS 2",
+            "channel": "ON Sport PLUS",
             "commentator": "غير محدد"
         },
         {
-            "league": "الدوري التركي",
-            "home_team": "طرابزون سبور",
-            "away_team": "كوجالي سبور",
-            "time": "17:00",
-            "status": "الشوط الأول",
-            "channel": "beIN SPORTS 2",
+            "league": "الدوري المصري",
+            "home_team": "البنك الأهلي",
+            "away_team": "القناة",
+            "time": "18:00",
+            "status": "لم تبدأ",
+            "channel": "ON Sport MAX",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري المصري",
+            "home_team": "غزل المحلة",
+            "away_team": "المقاولون العرب",
+            "time": "18:00",
+            "status": "لم تبدأ",
+            "channel": "ON Sport",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "كأس السوبر الإيطالي",
+            "home_team": "إنتر ميلان",
+            "away_team": "لاتسيو",
+            "time": "20:00",
+            "status": "لم تبدأ",
+            "channel": "‎MBC Action",
             "commentator": "غير محدد"
         },
         {
             "league": "الدوري البرتغالي",
-            "home_team": "ريو آفي",
-            "away_team": "بنفيكا",
+            "home_team": "سبورتينج براجا",
+            "away_team": "أكاديميكو فيزيو",
             "time": "18:45",
             "status": "لم تبدأ",
             "channel": "غير معلنة",
@@ -42,29 +60,20 @@
         },
         {
             "league": "الدوري البرتغالي",
-            "home_team": "فاماليكاو",
-            "away_team": "بورتو",
+            "home_team": "سبورتنج لشبونة",
+            "away_team": "إستوريل برايا",
             "time": "20:45",
             "status": "لم تبدأ",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
         {
-            "league": "الدوري السعودي",
-            "home_team": "الرياض",
-            "away_team": "الهلال",
-            "time": "14:45",
-            "status": "انتهت",
-            "channel": "ثمانية 2",
-            "commentator": "غير محدد"
-        },
-        {
-            "league": "الدوري السعودي",
-            "home_team": "الاتحاد",
-            "away_team": "الشباب",
-            "time": "17:00",
-            "status": "الشوط الأول",
-            "channel": "ثمانية 1",
+            "league": "الدوري التونسي",
+            "home_team": "الترجى الرياضي",
+            "away_team": "الترجي الجرجيسي",
+            "time": "13:00",
+            "status": "لم تبدأ",
+            "channel": "غير معلنة",
             "commentator": "غير محدد"
         }
     ]
