@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-22 06:30:45",
+    "last_updated": "2026-12-22 14:46:24",
     "total_matches": 8,
     "matches": [
         {
@@ -72,7 +72,7 @@
             "home_team": "الترجى الرياضي",
             "away_team": "الترجي الجرجيسي",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الثاني",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         }
