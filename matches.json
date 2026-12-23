@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-23 07:01:24",
+    "last_updated": "2026-12-23 15:01:35",
     "total_matches": 11,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "المصري",
             "away_team": "الجونة",
             "time": "15:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "ON Sport PLUS",
             "commentator": "غير محدد"
         },
@@ -36,7 +36,7 @@
             "home_team": "حتا",
             "away_team": "يونايتد اف سي",
             "time": "12:50",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -45,7 +45,7 @@
             "home_team": "اتحاد كلباء",
             "away_team": "بني ياس",
             "time": "12:50",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -90,7 +90,7 @@
             "home_team": "مستقبل المرسى",
             "away_team": "الافريقي التونسي",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
