@@ -1,6 +1,107 @@
 {
-    "status": "error",
-    "message": "403 Client Error: Forbidden for url: https://www.yallakora.com/match-center",
-    "total_matches": 0,
-    "matches": []
+    "status": "success",
+    "timezone": "Tunisia (GMT+1)",
+    "last_updated": "2026-12-23 07:01:24",
+    "total_matches": 11,
+    "matches": [
+        {
+            "league": "الدوري المصري",
+            "home_team": "المصري",
+            "away_team": "الجونة",
+            "time": "15:00",
+            "status": "لم تبدأ",
+            "channel": "ON Sport PLUS",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري المصري",
+            "home_team": "سموحة",
+            "away_team": "بيراميدز",
+            "time": "18:00",
+            "status": "لم تبدأ",
+            "channel": "ON Sport MAX",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري المصري",
+            "home_team": "الزمالك",
+            "away_team": "طلائع الجيش",
+            "time": "18:00",
+            "status": "لم تبدأ",
+            "channel": "ON Sport",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري الإماراتي",
+            "home_team": "حتا",
+            "away_team": "يونايتد اف سي",
+            "time": "12:50",
+            "status": "لم تبدأ",
+            "channel": "غير معلنة",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري الإماراتي",
+            "home_team": "اتحاد كلباء",
+            "away_team": "بني ياس",
+            "time": "12:50",
+            "status": "لم تبدأ",
+            "channel": "غير معلنة",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري الإماراتي",
+            "home_team": "عجمان",
+            "away_team": "الوصل",
+            "time": "15:35",
+            "status": "لم تبدأ",
+            "channel": "غير معلنة",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري المغربي",
+            "home_team": "نهضة بركان",
+            "away_team": "وداد تمارة",
+            "time": "16:00",
+            "status": "لم تبدأ",
+            "channel": "غير معلنة",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري المغربي",
+            "home_team": "المغرب الفاسي",
+            "away_team": "المغرب التطواني",
+            "time": "18:00",
+            "status": "لم تبدأ",
+            "channel": "غير معلنة",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري المغربي",
+            "home_team": "الجيش الملكي",
+            "away_team": "أمل تزنيت",
+            "time": "20:00",
+            "status": "لم تبدأ",
+            "channel": "غير معلنة",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري التونسي",
+            "home_team": "مستقبل المرسى",
+            "away_team": "الافريقي التونسي",
+            "time": "13:00",
+            "status": "لم تبدأ",
+            "channel": "غير معلنة",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "كأس السوبر السعودي",
+            "home_team": "أهلي جدة",
+            "away_team": "النصر",
+            "time": "16:00",
+            "status": "لم تبدأ",
+            "channel": "ثمانية 1",
+            "commentator": "غير محدد"
+        }
+    ]
 }
