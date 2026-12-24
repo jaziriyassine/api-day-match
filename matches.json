@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-24 07:40:25",
+    "last_updated": "2026-12-24 15:23:11",
     "total_matches": 13,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "الاتحاد السكندري",
             "away_team": "زد",
             "time": "15:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "ON Sport PLUS",
             "commentator": "غير محدد"
         },
@@ -36,7 +36,7 @@
             "home_team": "الانتاج الحربي",
             "away_team": "مسار",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -45,7 +45,7 @@
             "home_team": "حرس الحدود",
             "away_team": "مالية كفر الزيات",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -54,7 +54,7 @@
             "home_team": "الإسماعيلي",
             "away_team": "تيم اف سي",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ON Sport",
             "commentator": "غير محدد"
         },
@@ -63,7 +63,7 @@
             "home_team": "طنطا‏",
             "away_team": "كهرباء الإسماعيلية",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -72,7 +72,7 @@
             "home_team": "لافيينا أف سي",
             "away_team": "بلدية المحلة",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -81,7 +81,7 @@
             "home_team": "النصر",
             "away_team": "المصرية للاتصالات",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -90,7 +90,7 @@
             "home_team": "النصر الإماراتي",
             "away_team": "خورفكان",
             "time": "12:50",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -117,7 +117,7 @@
             "home_team": "الأولمبي الباجي",
             "away_team": "الصفاقســــي",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         }
