@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-24 15:23:11",
+    "last_updated": "2026-12-24 20:45:58",
     "total_matches": 13,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "الاتحاد السكندري",
             "away_team": "زد",
             "time": "15:00",
-            "status": "الشوط الأول",
+            "status": "انتهت",
             "channel": "ON Sport PLUS",
             "commentator": "غير محدد"
         },
@@ -18,7 +18,7 @@
             "home_team": "م. السويس بتروجت",
             "away_team": "مودرن سبورت",
             "time": "18:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ON Sport MAX",
             "commentator": "غير محدد"
         },
@@ -27,7 +27,7 @@
             "home_team": "سيراميكا كليوباترا",
             "away_team": "الأهلي",
             "time": "18:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ON Sport",
             "commentator": "غير محدد"
         },
@@ -99,7 +99,7 @@
             "home_team": "الشــارقة",
             "away_team": "العين",
             "time": "15:35",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -108,7 +108,7 @@
             "home_team": "الرجاء البيضاوي",
             "away_team": "الوداد البيضاوي",
             "time": "18:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
