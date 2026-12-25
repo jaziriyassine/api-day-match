@@ -1,123 +1,87 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-24 20:45:58",
-    "total_matches": 13,
+    "last_updated": "2026-12-25 01:02:42",
+    "total_matches": 9,
     "matches": [
         {
-            "league": "الدوري المصري",
-            "home_team": "الاتحاد السكندري",
-            "away_team": "زد",
-            "time": "15:00",
-            "status": "انتهت",
-            "channel": "ON Sport PLUS",
-            "commentator": "غير محدد"
-        },
-        {
-            "league": "الدوري المصري",
-            "home_team": "م. السويس بتروجت",
-            "away_team": "مودرن سبورت",
-            "time": "18:00",
-            "status": "انتهت",
+            "league": "دوري القسم الثاني-أ",
+            "home_team": "ديروط",
+            "away_team": "الترسانة",
+            "time": "12:30",
+            "status": "لم تبدأ",
             "channel": "ON Sport MAX",
             "commentator": "غير محدد"
         },
         {
-            "league": "الدوري المصري",
-            "home_team": "سيراميكا كليوباترا",
-            "away_team": "الأهلي",
-            "time": "18:00",
-            "status": "انتهت",
+            "league": "دوري القسم الثاني-أ",
+            "home_team": "السكة الحديد",
+            "away_team": "فاركو",
+            "time": "12:30",
+            "status": "لم تبدأ",
             "channel": "ON Sport",
             "commentator": "غير محدد"
         },
         {
             "league": "دوري القسم الثاني-أ",
-            "home_team": "الانتاج الحربي",
-            "away_team": "مسار",
+            "home_team": "بروكسي",
+            "away_team": "الداخلية",
             "time": "12:30",
-            "status": "انتهت",
+            "status": "لم تبدأ",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
         {
             "league": "دوري القسم الثاني-أ",
-            "home_team": "حرس الحدود",
-            "away_team": "مالية كفر الزيات",
+            "home_team": "نادى دلتا يونايتد",
+            "away_team": "المنصورة",
             "time": "12:30",
-            "status": "انتهت",
-            "channel": "غير معلنة",
-            "commentator": "غير محدد"
-        },
-        {
-            "league": "دوري القسم الثاني-أ",
-            "home_team": "الإسماعيلي",
-            "away_team": "تيم اف سي",
-            "time": "12:30",
-            "status": "انتهت",
-            "channel": "ON Sport",
-            "commentator": "غير محدد"
-        },
-        {
-            "league": "دوري القسم الثاني-أ",
-            "home_team": "طنطا‏",
-            "away_team": "كهرباء الإسماعيلية",
-            "time": "12:30",
-            "status": "انتهت",
-            "channel": "غير معلنة",
-            "commentator": "غير محدد"
-        },
-        {
-            "league": "دوري القسم الثاني-أ",
-            "home_team": "لافيينا أف سي",
-            "away_team": "بلدية المحلة",
-            "time": "12:30",
-            "status": "انتهت",
-            "channel": "غير معلنة",
-            "commentator": "غير محدد"
-        },
-        {
-            "league": "دوري القسم الثاني-أ",
-            "home_team": "النصر",
-            "away_team": "المصرية للاتصالات",
-            "time": "12:30",
-            "status": "انتهت",
+            "status": "لم تبدأ",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
         {
             "league": "الدوري الإماراتي",
-            "home_team": "النصر الإماراتي",
-            "away_team": "خورفكان",
+            "home_team": "الجــزيرة",
+            "away_team": "الظفرة",
             "time": "12:50",
-            "status": "انتهت",
+            "status": "لم تبدأ",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
         {
             "league": "الدوري الإماراتي",
-            "home_team": "الشــارقة",
-            "away_team": "العين",
+            "home_team": "شباب الأهلي",
+            "away_team": "الوحـــدة",
             "time": "15:35",
-            "status": "انتهت",
+            "status": "لم تبدأ",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
         {
             "league": "الدوري المغربي",
-            "home_team": "الرجاء البيضاوي",
-            "away_team": "الوداد البيضاوي",
-            "time": "18:00",
-            "status": "انتهت",
+            "home_team": "الكوكب المراكشي",
+            "away_team": "الفتح الرباطي",
+            "time": "20:00",
+            "status": "لم تبدأ",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
         {
             "league": "الدوري التونسي",
-            "home_team": "الأولمبي الباجي",
-            "away_team": "الصفاقســــي",
+            "home_team": "البنزرتي",
+            "away_team": "تقدم ساقية الداير",
             "time": "13:00",
-            "status": "انتهت",
+            "status": "لم تبدأ",
+            "channel": "غير معلنة",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري التونسي",
+            "home_team": "الملعب التونسي",
+            "away_team": "شبيبة العمران",
+            "time": "13:00",
+            "status": "لم تبدأ",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         }
