@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-25 15:26:52",
+    "last_updated": "2026-12-25 20:45:26",
     "total_matches": 9,
     "matches": [
         {
@@ -54,7 +54,7 @@
             "home_team": "شباب الأهلي",
             "away_team": "الوحـــدة",
             "time": "15:35",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -62,8 +62,8 @@
             "league": "الدوري المغربي",
             "home_team": "الكوكب المراكشي",
             "away_team": "الفتح الرباطي",
-            "time": "20:00",
-            "status": "لم تبدأ",
+            "time": "16:00",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
