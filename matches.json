@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-26 06:57:08",
+    "last_updated": "2026-12-26 13:58:51",
     "total_matches": 12,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "أستون فيلا",
             "away_team": "ليدز يونايتد",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "الشوط الثاني",
             "channel": "beIN SPORTS 1",
             "commentator": "غير محدد"
         },
@@ -99,7 +99,7 @@
             "home_team": "إتحاد بن قردان",
             "away_team": "الترجى الرياضي",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -108,7 +108,7 @@
             "home_team": "أمل حمام سوسة",
             "away_team": "مستقبل المرسى",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         }
