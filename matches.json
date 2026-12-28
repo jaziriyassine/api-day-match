@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-28 07:41:19",
+    "last_updated": "2026-12-28 18:29:36",
     "total_matches": 7,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "الجونة",
             "away_team": "غزل المحلة",
             "time": "15:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ON Sport PLUS",
             "commentator": "غير محدد"
         },
@@ -18,7 +18,7 @@
             "home_team": "المقاولون العرب",
             "away_team": "أبو قير للاسمدة",
             "time": "15:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ON Sport",
             "commentator": "غير محدد"
         },
@@ -27,7 +27,7 @@
             "home_team": "الأهلي",
             "away_team": "الاتحاد السكندري",
             "time": "18:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "ON Sport",
             "commentator": "غير محدد"
         },
@@ -36,7 +36,7 @@
             "home_team": "القناة",
             "away_team": "م. السويس بتروجت",
             "time": "18:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "ON Sport PLUS",
             "commentator": "غير محدد"
         },
@@ -45,7 +45,7 @@
             "home_team": "ماريتيمو",
             "away_team": "سبورتينج براجا",
             "time": "18:00",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
