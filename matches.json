@@ -1,58 +1,85 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-28 18:29:36",
-    "total_matches": 7,
+    "last_updated": "2026-12-29 02:03:08",
+    "total_matches": 13,
     "matches": [
         {
             "league": "الدوري المصري",
-            "home_team": "الجونة",
-            "away_team": "غزل المحلة",
+            "home_team": "وادي دجلة",
+            "away_team": "بترول أسيوط",
             "time": "15:00",
-            "status": "انتهت",
-            "channel": "ON Sport PLUS",
-            "commentator": "غير محدد"
-        },
-        {
-            "league": "الدوري المصري",
-            "home_team": "المقاولون العرب",
-            "away_team": "أبو قير للاسمدة",
-            "time": "15:00",
-            "status": "انتهت",
+            "status": "لم تبدأ",
             "channel": "ON Sport",
             "commentator": "غير محدد"
         },
         {
             "league": "الدوري المصري",
-            "home_team": "الأهلي",
-            "away_team": "الاتحاد السكندري",
+            "home_team": "طلائع الجيش",
+            "away_team": "سيراميكا كليوباترا",
+            "time": "15:00",
+            "status": "لم تبدأ",
+            "channel": "ON Sport MAX",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري المصري",
+            "home_team": "مودرن سبورت",
+            "away_team": "المصري",
             "time": "18:00",
-            "status": "الشوط الأول",
+            "status": "لم تبدأ",
             "channel": "ON Sport",
             "commentator": "غير محدد"
         },
         {
             "league": "الدوري المصري",
-            "home_team": "القناة",
-            "away_team": "م. السويس بتروجت",
+            "home_team": "زد",
+            "away_team": "سموحة",
             "time": "18:00",
-            "status": "الشوط الأول",
-            "channel": "ON Sport PLUS",
+            "status": "لم تبدأ",
+            "channel": "ON Sport MAX",
             "commentator": "غير محدد"
         },
         {
-            "league": "الدوري البرتغالي",
-            "home_team": "ماريتيمو",
-            "away_team": "سبورتينج براجا",
-            "time": "18:00",
-            "status": "الشوط الأول",
+            "league": "الدوري الإنجليزي",
+            "home_team": "توتنهام هوتسبر",
+            "away_team": "برايتون",
+            "time": "19:30",
+            "status": "لم تبدأ",
+            "channel": "beIN SPORTS 2",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري الإنجليزي",
+            "home_team": "هال سيتي",
+            "away_team": "ليدز يونايتد",
+            "time": "19:30",
+            "status": "لم تبدأ",
+            "channel": "beIN SPORTS 3",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري الإنجليزي",
+            "home_team": "إيفرتون",
+            "away_team": "مانشستر سيتي",
+            "time": "20:15",
+            "status": "لم تبدأ",
+            "channel": "beIN SPORTS 1",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "دوري القسم الثاني-أ",
+            "home_team": "المصرية للاتصالات",
+            "away_team": "الانتاج الحربي",
+            "time": "12:30",
+            "status": "لم تبدأ",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
         {
             "league": "الدوري البرتغالي",
-            "home_team": "جل فيسنتي",
-            "away_team": "أروكا",
+            "home_team": "كازا بيا",
+            "away_team": "فاماليكاو",
             "time": "18:45",
             "status": "لم تبدأ",
             "channel": "غير معلنة",
@@ -60,11 +87,38 @@
         },
         {
             "league": "الدوري البرتغالي",
-            "home_team": "بورتو",
-            "away_team": "ناسيونال ماديرا",
+            "home_team": "بنفيكا",
+            "away_team": "سبورتنج لشبونة",
             "time": "20:45",
             "status": "لم تبدأ",
             "channel": "غير معلنة",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري الإماراتي",
+            "home_team": "يونايتد اف سي",
+            "away_team": "خورفكان",
+            "time": "12:55",
+            "status": "لم تبدأ",
+            "channel": "غير معلنة",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري الإماراتي",
+            "home_team": "الشــارقة",
+            "away_team": "النصر الإماراتي",
+            "time": "12:55",
+            "status": "لم تبدأ",
+            "channel": "غير معلنة",
+            "commentator": "غير محدد"
+        },
+        {
+            "league": "الدوري الإماراتي",
+            "home_team": "العين",
+            "away_team": "عجمان",
+            "time": "15:45",
+            "status": "لم تبدأ",
+            "channel": "أبوظبي الرياضية - HD1",
             "commentator": "غير محدد"
         }
     ]
