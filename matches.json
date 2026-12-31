@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-31 07:01:23",
+    "last_updated": "2026-12-31 15:35:16",
     "total_matches": 6,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "بيراميدز",
             "away_team": "البنك الأهلي",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "الوقت الإضافي الثاني",
             "channel": "ON Sport MAX",
             "commentator": "غير محدد"
         },
@@ -18,7 +18,7 @@
             "home_team": "الزمالك",
             "away_team": "نادي الشرقية إنبي",
             "time": "13:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ON Sport",
             "commentator": "غير محدد"
         },
@@ -27,7 +27,7 @@
             "home_team": "تيم اف سي",
             "away_team": "ديروط",
             "time": "12:30",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "غير معلنة",
             "commentator": "غير محدد"
         },
@@ -36,7 +36,7 @@
             "home_team": "الاتفـــــاق",
             "away_team": "الفيحاء",
             "time": "13:10",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ثمانية 1",
             "commentator": "غير محدد"
         },
@@ -45,7 +45,7 @@
             "home_team": "الخلود",
             "away_team": "الحزم",
             "time": "15:10",
-            "status": "لم تبدأ",
+            "status": "الشوط الأول",
             "channel": "ثمانية 2",
             "commentator": "غير محدد"
         },
