@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2026-12-31 15:35:16",
+    "last_updated": "2026-12-31 21:41:49",
     "total_matches": 6,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "بيراميدز",
             "away_team": "البنك الأهلي",
             "time": "13:00",
-            "status": "الوقت الإضافي الثاني",
+            "status": "انتهت",
             "channel": "ON Sport MAX",
             "commentator": "غير محدد"
         },
@@ -45,7 +45,7 @@
             "home_team": "الخلود",
             "away_team": "الحزم",
             "time": "15:10",
-            "status": "الشوط الأول",
+            "status": "انتهت",
             "channel": "ثمانية 2",
             "commentator": "غير محدد"
         },
@@ -54,7 +54,7 @@
             "home_team": "الاتحاد",
             "away_team": "التعاون",
             "time": "17:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ثمانية 1",
             "commentator": "غير محدد"
         }
