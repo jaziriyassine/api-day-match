@@ -1,7 +1,7 @@
 {
     "status": "success",
     "timezone": "Tunisia (GMT+1)",
-    "last_updated": "2027-01-01 10:00:09",
+    "last_updated": "2027-01-01 18:05:04",
     "total_matches": 5,
     "matches": [
         {
@@ -9,7 +9,7 @@
             "home_team": "الأهلي",
             "away_team": "م. السويس بتروجت",
             "time": "15:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ON Sport",
             "commentator": "غير محدد"
         },
@@ -27,7 +27,7 @@
             "home_team": "أبها",
             "away_team": "الفتح",
             "time": "12:50",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ثمانية 3",
             "commentator": "غير محدد"
         },
@@ -36,7 +36,7 @@
             "home_team": "نادي نيوم",
             "away_team": "أهلي جدة",
             "time": "14:00",
-            "status": "لم تبدأ",
+            "status": "انتهت",
             "channel": "ثمانية 2",
             "commentator": "غير محدد"
         },
@@ -45,7 +45,7 @@
             "home_team": "النصر",
             "away_team": "الهلال",
             "time": "16:30",
-            "status": "لم تبدأ",
+            "status": "الشوط الثاني",
             "channel": "ثمانية 1",
             "commentator": "غير محدد"
         }
